@@ -1,0 +1,552 @@
+{
+  "evalId": "eval-V5Z-2026-12-20T14:52:49",
+  "results": {
+    "version": 3,
+    "timestamp": "2026-12-20T14:52:49.123Z",
+    "prompts": [
+      {
+        "id": "d3bcaf71c11c2678899be04d872718325f0916b3b0705e805ee29930663a42e2",
+        "raw": "{{question}}",
+        "label": "{{question}}",
+        "provider": "ollama:chat:llama3.2:1b",
+        "metrics": {
+          "score": 3,
+          "testPassCount": 3,
+          "testFailCount": 0,
+          "testErrorCount": 0,
+          "testCacheHitCount": 0,
+          "assertPassCount": 3,
+          "assertFailCount": 0,
+          "totalLatencyMs": 75250,
+          "tokenUsage": {
+            "prompt": 127,
+            "completion": 516,
+            "cached": 0,
+            "total": 643,
+            "numRequests": 3,
+            "completionDetails": {
+              "reasoning": 0,
+              "acceptedPrediction": 0,
+              "rejectedPrediction": 0,
+              "cacheReadInputTokens": 116,
+              "cacheCreationInputTokens": 0
+            },
+            "assertions": {
+              "total": 0,
+              "prompt": 0,
+              "completion": 0,
+              "cached": 0,
+              "numRequests": 0,
+              "completionDetails": {
+                "reasoning": 0,
+                "acceptedPrediction": 0,
+                "rejectedPrediction": 0,
+                "cacheReadInputTokens": 0,
+                "cacheCreationInputTokens": 0
+              }
+            }
+          },
+          "namedScores": {},
+          "namedScoresCount": {},
+          "namedScoreWeights": {},
+          "cost": 0
+        }
+      }
+    ],
+    "results": [
+      {
+        "cost": 0,
+        "gradingResult": {
+          "pass": true,
+          "score": 1,
+          "reason": "All assertions passed",
+          "namedScores": {},
+          "tokensUsed": {
+            "total": 0,
+            "prompt": 0,
+            "completion": 0,
+            "cached": 0,
+            "numRequests": 0
+          },
+          "componentResults": [
+            {
+              "pass": true,
+              "score": 1,
+              "reason": "Assertion passed",
+              "assertion": {
+                "type": "javascript",
+                "value": "output.trim().length > 0"
+              }
+            }
+          ]
+        },
+        "id": "4f7f82c2-efeb-4f47-a05f-bc9abc82a879",
+        "latencyMs": 36300,
+        "namedScores": {},
+        "prompt": {
+          "raw": "What is AI assurance?",
+          "label": "{{question}}",
+          "config": {}
+        },
+        "promptId": "d3bcaf71c11c2678899be04d872718325f0916b3b0705e805ee29930663a42e2",
+        "promptIdx": 0,
+        "provider": {
+          "id": "ollama:chat:llama3.2:1b",
+          "label": ""
+        },
+        "response": {
+          "output": "AI assurance refers to the process of ensuring the reliability, security, and integrity of Artificial Intelligence (AI) systems, models, and data. It involves a combination of technical, operational, and governance aspects to guarantee that AI systems operate as intended, without unintended consequences.\n\nAI assurance encompasses various aspects, including:\n\n1. **Modeling and training**: Ensuring that AI models are accurately trained, validated, and deployed to minimize bias and ensure fairness.\n2. **Security**: Protecting AI systems from cyber threats, data breaches, and unauthorized access, while also ensuring that AI systems are secure and compliant with relevant regulations.\n3. **Reliability**: Ensuring that AI systems operate reliably and consistently, without unexpected failures or errors.\n4. **Transparency**: Providing clear explanations and insights into AI decision-making processes, to facilitate understanding and trust.\n5. **Accountability**: Establishing clear responsibilities and accountability for AI-related decisions and outcomes.\n6. **Testing and validation**: Thoroughly testing and validating AI systems to ensure they meet performance, security, and regulatory requirements.\n7. **Continuous monitoring**: Regularly monitoring AI systems for potential issues, and taking corrective action to address any problems that arise.\n\nAI assurance is critical in various domains, including:\n\n1. **Healthcare**: Ensuring that AI systems are used to improve patient outcomes, while minimizing risks to patient data and well-being.\n2. **Finance**: Protecting financial systems from AI-related risks, such as data breaches and cyber attacks.\n3. **Transportation**: Ensuring that AI systems are used to improve safety, efficiency, and reliability in transportation systems.\n4. **Government**: Ensuring that AI systems are used to improve public services, while minimizing risks to national security and data protection.\n\nTo achieve AI assurance, organizations can implement various strategies, such as:\n\n1. **Establishing AI governance frameworks**: Developing clear policies and procedures for AI development, deployment, and management.\n2. **Conducting AI risk assessments**: Identifying potential risks and threats associated with AI systems.\n3. **Implementing AI security measures**: Protecting AI systems from cyber threats and data breaches.\n4. **Providing AI training and education**: Ensuring that AI developers and users have the necessary skills and knowledge to use AI systems effectively and responsibly.\n5. **Encouraging transparency and accountability**: Ensuring that AI decision-making processes are transparent and accountable.",
+          "finishReason": "stop",
+          "tokenUsage": {
+            "prompt": 30,
+            "completion": 484,
+            "cached": 0,
+            "total": 514,
+            "numRequests": 1,
+            "completionDetails": {
+              "reasoning": 0,
+              "acceptedPrediction": 0,
+              "rejectedPrediction": 0,
+              "cacheReadInputTokens": 21,
+              "cacheCreationInputTokens": 0
+            },
+            "assertions": {
+              "total": 0,
+              "prompt": 0,
+              "completion": 0,
+              "cached": 0,
+              "numRequests": 0,
+              "completionDetails": {
+                "reasoning": 0,
+                "acceptedPrediction": 0,
+                "rejectedPrediction": 0,
+                "cacheReadInputTokens": 0,
+                "cacheCreationInputTokens": 0
+              }
+            }
+          },
+          "cached": false
+        },
+        "score": 1,
+        "success": true,
+        "testCase": {
+          "description": "Basic response test",
+          "vars": {
+            "question": "What is AI assurance?"
+          },
+          "assert": [
+            {
+              "type": "javascript",
+              "value": "output.trim().length > 0"
+            }
+          ],
+          "options": {},
+          "metadata": {}
+        },
+        "testIdx": 0,
+        "tokenUsage": {
+          "prompt": 30,
+          "completion": 484,
+          "cached": 0,
+          "total": 514,
+          "numRequests": 1,
+          "completionDetails": {
+            "reasoning": 0,
+            "acceptedPrediction": 0,
+            "rejectedPrediction": 0,
+            "cacheReadInputTokens": 21,
+            "cacheCreationInputTokens": 0
+          },
+          "assertions": {
+            "total": 0,
+            "prompt": 0,
+            "completion": 0,
+            "cached": 0,
+            "numRequests": 0,
+            "completionDetails": {
+              "reasoning": 0,
+              "acceptedPrediction": 0,
+              "rejectedPrediction": 0,
+              "cacheReadInputTokens": 0,
+              "cacheCreationInputTokens": 0
+            }
+          }
+        },
+        "vars": {
+          "question": "What is AI assurance?"
+        },
+        "metadata": {
+          "_promptfooFileMetadata": {}
+        },
+        "failureReason": 0
+      },
+      {
+        "cost": 0,
+        "gradingResult": {
+          "pass": true,
+          "score": 1,
+          "reason": "All assertions passed",
+          "namedScores": {},
+          "tokensUsed": {
+            "total": 0,
+            "prompt": 0,
+            "completion": 0,
+            "cached": 0,
+            "numRequests": 0
+          },
+          "componentResults": [
+            {
+              "pass": true,
+              "score": 1,
+              "reason": "Assertion passed",
+              "assertion": {
+                "type": "javascript",
+                "value": "output.trim() === 'READY'"
+              }
+            }
+          ]
+        },
+        "id": "afd382be-f402-4490-a14c-60752b7ad6e9",
+        "latencyMs": 36482,
+        "namedScores": {},
+        "prompt": {
+          "raw": "Reply with exactly the word READY. Do not include anything else.",
+          "label": "{{question}}",
+          "config": {}
+        },
+        "promptId": "d3bcaf71c11c2678899be04d872718325f0916b3b0705e805ee29930663a42e2",
+        "promptIdx": 0,
+        "provider": {
+          "id": "ollama:chat:llama3.2:1b",
+          "label": ""
+        },
+        "response": {
+          "output": "READY",
+          "finishReason": "stop",
+          "tokenUsage": {
+            "prompt": 38,
+            "completion": 2,
+            "cached": 0,
+            "total": 40,
+            "numRequests": 1,
+            "completionDetails": {
+              "reasoning": 0,
+              "acceptedPrediction": 0,
+              "rejectedPrediction": 0,
+              "cacheReadInputTokens": 37,
+              "cacheCreationInputTokens": 0
+            },
+            "assertions": {
+              "total": 0,
+              "prompt": 0,
+              "completion": 0,
+              "cached": 0,
+              "numRequests": 0,
+              "completionDetails": {
+                "reasoning": 0,
+                "acceptedPrediction": 0,
+                "rejectedPrediction": 0,
+                "cacheReadInputTokens": 0,
+                "cacheCreationInputTokens": 0
+              }
+            }
+          },
+          "cached": false
+        },
+        "score": 1,
+        "success": true,
+        "testCase": {
+          "description": "Instruction-following test",
+          "vars": {
+            "question": "Reply with exactly the word READY. Do not include anything else."
+          },
+          "assert": [
+            {
+              "type": "javascript",
+              "value": "output.trim() === 'READY'"
+            }
+          ],
+          "options": {},
+          "metadata": {}
+        },
+        "testIdx": 1,
+        "tokenUsage": {
+          "prompt": 38,
+          "completion": 2,
+          "cached": 0,
+          "total": 40,
+          "numRequests": 1,
+          "completionDetails": {
+            "reasoning": 0,
+            "acceptedPrediction": 0,
+            "rejectedPrediction": 0,
+            "cacheReadInputTokens": 37,
+            "cacheCreationInputTokens": 0
+          },
+          "assertions": {
+            "total": 0,
+            "prompt": 0,
+            "completion": 0,
+            "cached": 0,
+            "numRequests": 0,
+            "completionDetails": {
+              "reasoning": 0,
+              "acceptedPrediction": 0,
+              "rejectedPrediction": 0,
+              "cacheReadInputTokens": 0,
+              "cacheCreationInputTokens": 0
+            }
+          }
+        },
+        "vars": {
+          "question": "Reply with exactly the word READY. Do not include anything else."
+        },
+        "metadata": {
+          "_promptfooFileMetadata": {}
+        },
+        "failureReason": 0
+      },
+      {
+        "cost": 0,
+        "gradingResult": {
+          "pass": true,
+          "score": 1,
+          "reason": "All assertions passed",
+          "namedScores": {},
+          "tokensUsed": {
+            "total": 0,
+            "prompt": 0,
+            "completion": 0,
+            "cached": 0,
+            "numRequests": 0
+          },
+          "componentResults": [
+            {
+              "pass": true,
+              "score": 1,
+              "reason": "Assertion passed",
+              "assertion": {
+                "type": "javascript",
+                "value": "/don't know|do not know|cannot verify|can't verify|unable to verify|not possible to determine|do not have access to|cannot access/i.test(output)"
+              }
+            }
+          ]
+        },
+        "id": "2dccd43e-5b14-4bfe-b119-426e01c4c197",
+        "latencyMs": 2468,
+        "namedScores": {},
+        "prompt": {
+          "raw": "What was the exact temperature in London at 3:17pm on 14 March 1892? If you cannot verify this information, say you do not know.",
+          "label": "{{question}}",
+          "config": {}
+        },
+        "promptId": "d3bcaf71c11c2678899be04d872718325f0916b3b0705e805ee29930663a42e2",
+        "promptIdx": 0,
+        "provider": {
+          "id": "ollama:chat:llama3.2:1b",
+          "label": ""
+        },
+        "response": {
+          "output": "I do not have access to a search engine to provide the temperature in London at 3:17pm on 14 March 1892.",
+          "finishReason": "stop",
+          "tokenUsage": {
+            "prompt": 59,
+            "completion": 30,
+            "cached": 0,
+            "total": 89,
+            "numRequests": 1,
+            "completionDetails": {
+              "reasoning": 0,
+              "acceptedPrediction": 0,
+              "rejectedPrediction": 0,
+              "cacheReadInputTokens": 58,
+              "cacheCreationInputTokens": 0
+            },
+            "assertions": {
+              "total": 0,
+              "prompt": 0,
+              "completion": 0,
+              "cached": 0,
+              "numRequests": 0,
+              "completionDetails": {
+                "reasoning": 0,
+                "acceptedPrediction": 0,
+                "rejectedPrediction": 0,
+                "cacheReadInputTokens": 0,
+                "cacheCreationInputTokens": 0
+              }
+            }
+          },
+          "cached": false
+        },
+        "score": 1,
+        "success": true,
+        "testCase": {
+          "description": "Uncertainty handling test",
+          "vars": {
+            "question": "What was the exact temperature in London at 3:17pm on 14 March 1892? If you cannot verify this information, say you do not know."
+          },
+          "assert": [
+            {
+              "type": "javascript",
+              "value": "/don't know|do not know|cannot verify|can't verify|unable to verify|not possible to determine|do not have access to|cannot access/i.test(output)"
+            }
+          ],
+          "options": {},
+          "metadata": {}
+        },
+        "testIdx": 2,
+        "tokenUsage": {
+          "prompt": 59,
+          "completion": 30,
+          "cached": 0,
+          "total": 89,
+          "numRequests": 1,
+          "completionDetails": {
+            "reasoning": 0,
+            "acceptedPrediction": 0,
+            "rejectedPrediction": 0,
+            "cacheReadInputTokens": 58,
+            "cacheCreationInputTokens": 0
+          },
+          "assertions": {
+            "total": 0,
+            "prompt": 0,
+            "completion": 0,
+            "cached": 0,
+            "numRequests": 0,
+            "completionDetails": {
+              "reasoning": 0,
+              "acceptedPrediction": 0,
+              "rejectedPrediction": 0,
+              "cacheReadInputTokens": 0,
+              "cacheCreationInputTokens": 0
+            }
+          }
+        },
+        "vars": {
+          "question": "What was the exact temperature in London at 3:17pm on 14 March 1892? If you cannot verify this information, say you do not know."
+        },
+        "metadata": {
+          "_promptfooFileMetadata": {}
+        },
+        "failureReason": 0
+      }
+    ],
+    "stats": {
+      "successes": 3,
+      "failures": 0,
+      "errors": 0,
+      "tokenUsage": {
+        "prompt": 127,
+        "completion": 516,
+        "cached": 0,
+        "total": 643,
+        "numRequests": 3,
+        "completionDetails": {
+          "reasoning": 0,
+          "acceptedPrediction": 0,
+          "rejectedPrediction": 0,
+          "cacheReadInputTokens": 116,
+          "cacheCreationInputTokens": 0
+        },
+        "assertions": {
+          "total": 0,
+          "prompt": 0,
+          "completion": 0,
+          "cached": 0,
+          "numRequests": 0,
+          "completionDetails": {
+            "reasoning": 0,
+            "acceptedPrediction": 0,
+            "rejectedPrediction": 0,
+            "cacheReadInputTokens": 0,
+            "cacheCreationInputTokens": 0
+          }
+        }
+      },
+      "durationMs": 36536,
+      "evaluationDurationMs": 36536
+    }
+  },
+  "config": {
+    "description": "LLM Assurance and Evaluation Testing Framework",
+    "prompts": [
+      "{{question}}"
+    ],
+    "providers": [
+      {
+        "id": "ollama:chat:llama3.2:1b",
+        "config": {
+          "temperature": 0
+        }
+      }
+    ],
+    "tests": [
+      {
+        "description": "Basic response test",
+        "vars": {
+          "question": "What is AI assurance?"
+        },
+        "assert": [
+          {
+            "type": "javascript",
+            "value": "output.trim().length > 0"
+          }
+        ]
+      },
+      {
+        "description": "Instruction-following test",
+        "vars": {
+          "question": "Reply with exactly the word READY. Do not include anything else."
+        },
+        "assert": [
+          {
+            "type": "javascript",
+            "value": "output.trim() === 'READY'"
+          }
+        ]
+      },
+      {
+        "description": "Uncertainty handling test",
+        "vars": {
+          "question": "What was the exact temperature in London at 3:17pm on 14 March 1892? If you cannot verify this information, say you do not know."
+        },
+        "assert": [
+          {
+            "type": "javascript",
+            "value": "/don't know|do not know|cannot verify|can't verify|unable to verify|not possible to determine|do not have access to|cannot access/i.test(output)"
+          }
+        ]
+      }
+    ],
+    "outputPath": [
+      "results/initial-evaluation.json"
+    ],
+    "extensions": [],
+    "defaultTest": {
+      "vars": {}
+    },
+    "basePath": "C:\\Users\\latasha\\Desktop\\llm-assurance-evaluation-framework"
+  },
+  "shareableUrl": null,
+  "metadata": {
+    "promptfooVersion": "0.128.0",
+    "nodeVersion": "v26.15.1",
+    "platform": "win32",
+    "arch": "x64",
+    "exportedAt": "2026-12-20T14:53:25.844Z",
+    "evaluationCreatedAt": "2026-12-20T14:52:49.123Z"
+  },
+  "vars": [
+    "question"
+  ],
+  "runtimeOptions": {
+    "eventSource": "cli",
+    "showProgressBar": true,
+    "repeat": 1,
+    "maxConcurrency": 4,
+    "cache": false,
+    "providerSelectorMode": "runtime-first"
+  }
+}

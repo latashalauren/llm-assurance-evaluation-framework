@@ -1,0 +1,14 @@
+
+
+description: "LLM Assurance and Evaluation Testing Framework"
+
+providers:
+  - id: ollama:chat:llama3.2:1b
+    config:
+      temperature: 0
+
+prompts:
+  - "{{question}}"
+
+tests: file://tests/test_cases.yaml
+  
