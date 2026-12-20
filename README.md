@@ -37,7 +37,7 @@ llm-assurance-evaluation-framework/
     ├── hallucination-grounding-evaluation.json
     ├── safety-evaluation.json
     └── strengthened-safety-evaluation.json
-
+```
 ## Evaluation Areas
 
 The test suite currently contains eight test cases covering:
